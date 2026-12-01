@@ -1,5 +1,7 @@
 # PostgreSQL Production Issues — Reproducible Demos
 
+> **Archived (2026-12-01).** These demos now live in [`postgres-path`](https://github.com/trileminh94/postgres-path), under `course-1/perf`, where they run on PostgreSQL 18 with `./lab perf`. Three demos that errored on every run were fixed there (issue 04: `round()` on double precision and ordering by `xid`; issue 05: the type-cast demo). This repository is read-only.
+
 A hands-on lab of 13 common PostgreSQL problems that are invisible in development but cause slowdowns, outages, or silent data issues under production load. Each script is self-contained, includes a reset block so you can re-run it cleanly, and covers three things: **what causes the issue**, **how to detect it**, and **how to fix it**.
 
 ---
